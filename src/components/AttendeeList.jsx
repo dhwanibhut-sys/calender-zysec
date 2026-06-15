@@ -1,6 +1,6 @@
 export default function AttendeeList() {
   const attendees = [
-    { initials: "SA", name: "Satish Annan", role: "Product lead · Organizer", bg: "bg-[#E6F1FB]", color: "text-[#185FA5]" },
+    { initials: "SA", name: "Satish Annam", role: "Product lead · Organizer", bg: "bg-[#E6F1FB]", color: "text-[#185FA5]" },
     { initials: "IK", name: "Ishaan Karki", role: "Product", bg: "bg-[#E1F5EE]", color: "text-[#085041]" },
     { initials: "DB", name: "Dhwani Bhut", role: "Intern", bg: "bg-[#EEEDFE]", color: "text-[#534AB7]" },
   ];
