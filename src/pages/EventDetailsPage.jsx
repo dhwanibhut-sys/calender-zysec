@@ -42,7 +42,7 @@ export default function EventDetailsPage() {
                 </div>
                 <div className="text-[12px] text-gray-500 flex items-center gap-1.5">
                   <Sparkles size={14} className="text-[#534AB7]" />
-                  AI · triggered by C3 incident #2026-0431 · authorized by Arjun Sharma · Jun 12, 2:03 PM
+                  AI · triggered by C3 incident #2026-0431 · authorized by Satish Annam · Jun 12, 2:03 PM
                 </div>
               </div>
             </div>
