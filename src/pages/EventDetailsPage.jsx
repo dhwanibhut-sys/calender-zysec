@@ -3,6 +3,7 @@ import { Clock, MapPin, Lock, Sparkles, CalendarPlus, Video, FileText, ListCheck
 import Navbar from "../components/Navbar";
 import AttendeeList from "../components/AttendeeList";
 import AIContextBox from "../components/AIContextBox";
+import InviteResponse from "../components/InviteResponse";
 
 export default function EventDetailsPage() {
   const { id } = useParams(); // Using ID from route if needed for data fetching
@@ -35,6 +36,7 @@ export default function EventDetailsPage() {
 
           <div className="flex gap-4 flex-col md:flex-row">
             <div className="flex-1">
+              <InviteResponse />
               <AttendeeList />
               <div className="mb-4">
                 <div className="text-[11px] font-medium text-gray-500 uppercase tracking-wider mb-2">
